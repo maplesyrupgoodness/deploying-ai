@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/deploying-ai-env/bin/python",
+    "python.envFile": "${workspaceFolder}/.env"
+}
